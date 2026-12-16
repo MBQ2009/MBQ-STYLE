@@ -1,0 +1,423 @@
+```css
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #ffffff;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: 'boy';
+    src: url('../font/Romance Delighter.ttf');
+}
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+.main-header {
+    width: 100%;
+    background: #ffffff;
+    position: relative;
+    z-index: 1000;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.navbar {
+    min-height: 85px;
+    padding: 12px 0;
+}
+
+
+/* LOGO */
+
+.navbar-brand {
+   height: 90px;
+   height: 80px;
+
+    
+}
+
+.navbar-brand span {
+    color: #b18a45;
+}
+
+
+/* NAVIGATION */
+
+.navbar-nav {
+    gap: 10px;
+}
+
+.navbar-nav .nav-link {
+    color: #222222;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 12px 9px !important;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #b18a45;
+}
+
+
+/* DROPDOWN */
+
+.dropdown-menu {
+    border: none;
+    border-radius: 0;
+    padding: 10px 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-menu .dropdown-item {
+    font-size: 12px;
+    padding: 11px 20px;
+    transition: 0.3s;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background: #f7f3ec;
+    color: #b18a45;
+}
+
+
+/* SEARCH */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+    padding: 4px 0;
+}
+
+.search-form input {
+    width: 110px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+    background: transparent;
+}
+
+.search-form button {
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    cursor: pointer;
+    color: #111111;
+}
+
+
+/* =========================
+   FASHION SLIDER
+========================= */
+
+.fashion-slider {
+    padding: 25px 40px;
+    background: #ffffff;
+}
+
+#fashionCarousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.carousel-item {
+    height: 540px;
+    position: relative;
+}
+
+
+/* SLIDER IMAGES */
+
+.slider-image {
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* DARK OVERLAY */
+
+.slider-overlay {
+    position: absolute;
+    inset: 0;
+
+}
+
+
+/* SLIDER TEXT */
+
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    left: 10%;
+    right: 10%;
+    transform: translateY(-50%);
+    text-align: left;
+    padding: 20px;
+    max-width: 650px;
+    background-color: #11111180;
+}
+
+.slider-small-text {
+    color: #d5ae69;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.carousel-caption h1 {
+    
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1.15;
+    font-family: boy;
+}
+
+.slider-description {
+    color: #eeeeee;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+
+/* SLIDER BUTTON */
+
+.slider-btn {
+    display: inline-block;
+    background: #b18a45;
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 1px solid #b18a45;
+    transition: 0.3s;
+}
+
+.slider-btn:hover {
+    background: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+
+/* SLIDER INDICATORS */
+
+.carousel-indicators {
+    z-index: 5;
+}
+
+.carousel-indicators button {
+    width: 30px !important;
+    height: 4px !important;
+    border: none !important;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.main-footer {
+    background: #111111;
+    color: #cccccc;
+    padding: 65px 0 0;
+    margin-top: 25px;
+}
+
+.main-footer h5 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER LOGO */
+
+.footer-logo {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    color: #b18a45;
+}
+
+.main-footer p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #aaaaaa;
+}
+
+
+/* FOOTER LINKS */
+
+.main-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-footer ul li {
+    margin-bottom: 13px;
+}
+
+.main-footer ul li a {
+    color: #aaaaaa;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.main-footer ul li a:hover {
+    color: #d5ae69;
+    padding-left: 5px;
+}
+
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    margin-top: 45px;
+    padding: 22px 0;
+    border-top: 1px solid #333333;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 11px;
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 991px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar-nav {
+        gap: 0;
+        margin-top: 15px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 0 !important;
+    }
+
+    .search-form {
+        width: fit-content;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .fashion-slider {
+        padding: 15px;
+    }
+
+    .carousel-item,
+    .slider-image {
+        height: 450px;
+    }
+
+    .carousel-caption h1 {
+        font-size: 42px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        font-size: 23px;
+    }
+
+    .fashion-slider {
+        padding: 10px;
+    }
+
+    .carousel-item,
+    .slider-image {
+        height: 430px;
+    }
+
+    .carousel-caption {
+        left: 8%;
+        right: 8%;
+    }
+
+    .slider-small-text {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .carousel-caption h1 {
+        font-size: 30px;
+    }
+
+    .slider-description {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .slider-btn {
+        padding: 12px 20px;
+        font-size: 10px;
+    }
+
+    .main-footer {
+        padding-top: 45px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+```
